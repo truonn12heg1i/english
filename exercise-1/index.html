@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vocabulary Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="page-navigation">
+        <a href="../index.html">← Trang chủ</a>
+        <span>ThammTruongg / TỪ VỰNG</span>
+    </div>
+
+    <div class="container">
+
+        <h1>VOCABULARY TEST</h1>
+        <p class="subtitle">English 10 - Global Success</p>
+
+        <div class="info">
+            <span id="question-number">Câu 1 / 20</span>
+            <span id="score">Điểm: 0</span>
+        </div>
+
+        <div class="progress">
+            <div id="progress-bar"></div>
+        </div>
+
+        <div class="question-box">
+
+            <div class="unit" id="unit">UNIT 1</div>
+
+            <h2>Điền từ vựng tiếng Anh</h2>
+
+            <div class="meaning">
+                <span>Nghĩa tiếng Việt:</span>
+                <h3 id="meaning">Lợi ích</h3>
+            </div>
+
+            <div class="input-group">
+                <label for="word">Từ vựng tiếng Anh</label>
+                <input type="text" id="word" placeholder="Nhập từ vựng...">
+            </div>
+
+            <div class="input-group">
+                <label for="type">Từ loại</label>
+                <input type="text" id="type" placeholder="Ví dụ: n, v, adj, adv...">
+            </div>
+
+            <div id="result"></div>
+
+            <button id="check-btn" onclick="checkAnswer()">
+                Kiểm tra
+            </button>
+
+            <button id="next-btn" onclick="nextQuestion()" hidden>
+                Câu tiếp theo →
+            </button>
+
+        </div>
+
+        <div class="footer">
+            <span>Unit 1 - Unit 4</span>
+            <span id="correct-count">Tiền: 0</span>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
