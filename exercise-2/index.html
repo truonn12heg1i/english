@@ -1,20 +1,82 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bài tập đang xây dựng</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Python Practice - Game</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js"></script>
 </head>
 <body>
-    <main class="placeholder">
-        <a class="back-link" href="../index.html">← Quay về trang chủ</a>
-        <div class="icon">✎</div>
-        <p class="eyebrow">STUDY HUB</p>
-        <h1>BÀI TẬP ĐANG ĐƯỢC XÂY DỰNG</h1>
-        <p>Nội dung của trang này hiện đang được viết code.</p>
-        <span class="status">COMING SOON</span>
-        <a class="home-button" href="../index.html">Về trang chủ</a>
-    </main>
+
+  <div class="page-navigation">
+    <a href="../index.html">← Trang chủ</a>
+    <span>ThammTruongg / TỪ VỰNG</span>
+  </div>
+
+  <main class="container">
+
+    <header class="top">
+      <div>
+        <p class="eyebrow">CODING CHALLENGE</p>
+        <h1>PYTHON</h1>
+        <p class="subtitle">Luyện tập lập trình qua 40 thử thách</p>
+      </div>
+      <div class="score-card">
+        <span>Tiến độ</span>
+        <strong id="progressText">0 / 40</strong>
+        <div class="progress"><div id="progressBar"></div></div>
+      </div>
+    </header>
+
+    <section class="question-card">
+      <div class="question-meta">
+        <span id="partLabel" class="tag">PHẦN 1 · PRINT</span>
+        <span id="difficulty" class="difficulty">Dễ</span>
+      </div>
+      <div class="question-heading">
+        <h2 id="questionNumber">Bài 1</h2>
+        <span id="questionCount">01 / 40</span>
+      </div>
+      <p id="questionText" class="question-text"></p>
+      <div class="hint" id="hintText"></div>
+    </section>
+
+    <section class="editor-card">
+      <div class="editor-top">
+        <div><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+        <span>main.py</span>
+        <span class="language">Python 3</span>
+      </div>
+      <textarea id="codeInput" spellcheck="false" autocapitalize="off" autocomplete="off">print("Hello, Python!")</textarea>
+      <div class="editor-actions">
+        <button id="runBtn" class="btn btn-run">▶ Chạy thử</button>
+        <button id="resetBtn" class="btn btn-light">Xóa code</button>
+      </div>
+    </section>
+
+    <section class="output-card">
+      <div class="output-heading"><h3>Kết quả chạy</h3><span id="runStatus">Chưa chạy</span></div>
+      <pre id="outputBox">Kết quả sẽ hiển thị ở đây... ( câu 1 sẽ hơi lag xíu )</pre>
+    </section>
+
+    <section class="submit-row">
+      <div>
+        <h3>Nộp bài</h3>
+        <p>Chạy code trước mới nộp nhaaaaa thamiuu.</p>
+      </div>
+      <button id="submitBtn" class="btn btn-submit">Nộp bài →</button>
+    </section>
+
+    <div id="feedback" class="feedback" aria-live="polite"></div>
+
+    <nav class="bottom-nav">
+      <button id="prevBtn" class="btn btn-light">← Bài trước</button>
+      <span id="solvedText">Đã hoàn thành: 0 bài</span>
+      <button id="nextBtn" class="btn btn-light">Bài tiếp →</button>
+    </nav>
+    <p class="footnote">Lưu ý: Kết nối internet lần đầu để tải tài nguyên.</p>
+  </main>
+  <script src="script.js"></script>
 </body>
 </html>
